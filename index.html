@@ -287,6 +287,30 @@
             <span>Python</span><span>OpenCV</span><span>Haar Cascade</span><span>imutils</span>
           </div>
         </article>
+
+        <article class="project-card reveal">
+          <div class="pc-glow"></div>
+          <div class="pc-head">
+            <span class="pc-icon">◐</span>
+            <h3>Hand Gesture Volume Control <span class="pc-tag-inline">CV</span></h3>
+          </div>
+          <p class="pc-desc">
+            Control your system volume with just your hand — no keyboard, no mouse.
+            Real-time hand tracking maps the pinch distance between your thumb and
+            index finger to smooth 0–100% volume adjustment.
+          </p>
+          <ul class="pc-points">
+            <li>MediaPipe detects 21 hand landmarks; tracks thumb tip (id&nbsp;4) &amp; index tip (id&nbsp;8) in real time.</li>
+            <li>Euclidean distance between fingertips mapped to volume via NumPy interpolation with clamping.</li>
+            <li>Exponential smoothing (0.2 factor) for fluid, jitter-free volume transitions.</li>
+            <li>Live OpenCV UI — landmark overlay, connecting line, distance readout, and a dynamic volume bar.</li>
+            <li>Direct Windows system-audio control through the Pycaw <code>IAudioEndpointVolume</code> interface.</li>
+          </ul>
+          <div class="pc-stack">
+            <span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>NumPy</span><span>Pycaw</span>
+          </div>
+          <a class="pc-link" href="https://github.com/DakshVaghela/Hand-Gesture-Volume-Control-" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </article>
       </div>
     </section>
 
